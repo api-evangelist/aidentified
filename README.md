@@ -100,17 +100,24 @@ The permissions the API asks for.
 
 - [Aidentified Scopes](https://apis.io/scopes/aidentified/aidentified-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Aidentified Plans Pricing](https://apis.io/plans/aidentified/aidentified-plans-pricing/)
+- [Aidentified Price Estimates](https://apis.io/plans/aidentified/aidentified-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
 - [Aidentified Rate Limits](https://apis.io/rate-limits/aidentified/aidentified-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Aidentified Finops](https://apis.io/finops/aidentified/aidentified-finops/)
 
 ## Where to find this API
 
@@ -128,18 +135,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 40.9** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
+| Discoverability | 75.0 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 85.5 |
+| Access clarity | 89.4 |
 
-**Agent readiness 24.7** — agent-aware
+**Agent readiness 24.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -164,8 +171,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 39.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 33.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aidentified/](https://apis.io/providers/aidentified/).
 
