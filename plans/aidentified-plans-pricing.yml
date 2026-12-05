@@ -1,0 +1,77 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://www.aidentified.com/platform/product-overview---saas-signup
+sources:
+- https://www.aidentified.com/platform/product-overview---saas-signup
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: per-seat
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+  managed_tier: Starter
+published: true
+note: Subscription plans page for Aidentified platform; API listed as an access option but not separately
+  priced.
+plan_count: 3
+currency: USD
+plans:
+- name: Starter
+  price_text: $49 per user/month
+  price: 49
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: 125 monthly credits, 100 saved searches, 75K import records, 50 import files, 16 wealth
+    triggers
+- name: Premium
+  price_text: $199 per user/month
+  price: 199
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: 5,000 yearly credits, 100 saved searches, 75K import records, 50 import files, 16 wealth
+    triggers, 1 free CRM integration
+- name: Enterprise
+  price_text: Custom per user/month
+  period: month
+  unit: per user
+  included_quota: Volume-based data enrichment, unlimited saved searches/import records/import files,
+    SSO, dedicated onboarding, expedited support
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - seat
+  units:
+  - seat
+  plans:
+  - name: Starter
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Premium
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Enterprise
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
